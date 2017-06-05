@@ -1,5 +1,2 @@
-Welcome to the derive wiki!
-***
+**Welcome to the derive wiki!**
 
-
-***
